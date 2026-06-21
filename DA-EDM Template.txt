@@ -1,0 +1,258 @@
+<center style="width: 100%; background: #f3f6f8;" role="article" aria-roledescription="email">
+  <table style="background: #f3f6f8;" role="none" border="0" width="100%" cellspacing="0" cellpadding="0">
+    <tbody>
+      <tr>
+        <td style="padding: 24px 0;" align="center">
+          <table class="container" style="width: 600px; background: #ffffff; border-radius: 14px; overflow: hidden;" role="none" border="0" width="600" cellspacing="0" cellpadding="0"><!-- PREHEADER / VIEW ONLINE -->
+            <tbody>
+              <tr>
+                <td style="padding: 10px 18px 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 11px; line-height: 16px; color: #7a7a7a;" align="center">Fresh travel deals &amp; big savings. Also available to <a style="color: #fb2f54; text-decoration: underline;" href="{%view_in_browser_url%}" target="_blank" rel="noopener" aria-invalid="true">View Online</a></td>
+              </tr>
+              <!-- HEADER -->
+              <tr>
+                <td style="padding: 16px 24px 14px;">
+                  <table role="none" border="0" width="100%" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td align="left" valign="middle" width="170"><a style="text-decoration: none;" href="https://dealsaway.com" target="_blank" rel="noopener"> <img style="display: block; border: 0;" src="https://hfikpy.stripocdn.email/content/guids/CABINET_f72780504292038fb37c2bc78ad431906e766d3b38e03bd3e6d189c8d5d1b8f5/images/dealsawaylogomedium_9rN.png" alt="DealsAway" width="160" height="24"> </a></td>
+                        <td style="font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 13px; line-height: 18px; color: #1b1d21; padding-right: 14px;" align="right" valign="middle"><strong style="color: #fb2f54;">Better holidays. Better deals.</strong><br><strong style="color: #2b2230;">Real Aussie service.</strong></td>
+                        <td align="right" valign="middle" width="118"><a href="https://traveltick.com.au/" target="_blank" rel="noopener"><img style="display: block; border: 0; max-width: 108px; height: auto;" src="https://res.cloudinary.com/dealsaway/image/upload/v1781433167/emails/marketing/atia.png" alt="ATIA Accredited Travel Agency" width="802"></a></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- CALL BAR -->
+              <tr>
+                <td style="background: #2b2230; color: #ffffff; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 14px; line-height: 20px; padding: 10px 16px; mso-line-height-rule: exactly;" align="center">Questions? Call our Aussie team on <a style="color: #ffffff; text-decoration: none; font-weight: bold;" href="tel:+611300956058">1300 95 60 58</a>&nbsp;<span style="font-size: 11px;">(Mon-Fri 9am-6pm)</span></td>
+              </tr>
+              <!-- INTRO -->
+              <tr>
+                <td class="px-16" style="padding: 20px 24px 4px;">
+                  <p style="margin: 0 0 4px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 13px; line-height: 18px; color: #fb2f54; font-weight: 900; text-transform: uppercase; letter-spacing: .8px;">TODAY'S handpicked DEALS</p>
+                  <h1 style="margin: 0 0 8px; font-family: 'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 27px; line-height: 1.14; color: #101014; letter-spacing: .1px;">Europe called. We found the good bits.</h1>
+                  <p style="margin: 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 14px; line-height: 21px; color: #424242;">Two proper bucket-list breaks, sharp DealsAway pricing and support from real Aussie travel experts before, during and after you book.</p>
+                </td>
+              </tr>
+              <!-- DEAL 1 -->
+              <tr>
+                <td class="px-16" style="padding: 20px 24px 0;">
+                  <table style="width: 552px;" role="none" border="0" width="552" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td class="hero-main" style="padding-right: 8px; font-size: 0; line-height: 0;" valign="top" width="340"><a style="text-decoration: none;" href="https://www.dealsaway.com/destination/portugal/trip/OTY2/11-day-lisbon-porto-and-douro-valley-cruise-incl.-lisbon-porto-port-tastings-all-inclusive-river-cruise-%2B-more." target="_blank" rel="noopener"> <img style="display: block; border: 0; border-radius: 14px; width: 332px; height: 220px;" src="https://res.cloudinary.com/dealsaway/image/upload/c_fill,w_664,h_440,g_auto,f_auto,q_auto/v1/dealsaway/966/trip/966/featured_product_photo/shutterstock_365359853170289360083_bxqdk3" alt="Porto river view" width="332" height="220"> </a></td>
+                        <td class="side-imgs" style="font-size: 0; line-height: 0;" valign="top" width="212"><a style="text-decoration: none;" href="https://www.dealsaway.com/destination/portugal/trip/OTY2/11-day-lisbon-porto-and-douro-valley-cruise-incl.-lisbon-porto-port-tastings-all-inclusive-river-cruise-%2B-more." target="_blank" rel="noopener"> <img style="display: block; border: 0; border-radius: 14px; width: 212px; height: 106px;" src="https://res.cloudinary.com/dealsaway/image/upload/c_fill,w_424,h_212,g_auto,f_auto,q_auto/v1/dealsaway/966/trip/966/product_photo/shutterstock_22830723931702893265876_qtjzl1" alt="Lisbon tram" width="212" height="106"> </a>
+                          <div style="height: 8px; line-height: 8px; font-size: 8px;">&nbsp;</div>
+                          <a style="text-decoration: none;" href="https://www.dealsaway.com/destination/portugal/trip/OTY2/11-day-lisbon-porto-and-douro-valley-cruise-incl.-lisbon-porto-port-tastings-all-inclusive-river-cruise-%2B-more." target="_blank" rel="noopener"> <img style="display: block; border: 0; border-radius: 14px; width: 212px; height: 106px;" src="https://res.cloudinary.com/dealsaway/image/upload/c_fill,w_424,h_212,g_auto,f_auto,q_auto/v1/dealsaway/966/trip/966/product_photo/mrgx3pnzwlqr917wodan" alt="Douro Valley cruise" width="212" height="106"> </a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table style="margin-top: 10px;" role="presentation" border="0" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="background: #FF3B5C; border-radius: 999px; padding: 7px 15px;" bgcolor="#FF3B5C"><a style="text-decoration: none;" href="https://www.dealsaway.com/destination/portugal/trip/OTY2/11-day-lisbon-porto-and-douro-valley-cruise-incl.-lisbon-porto-port-tastings-all-inclusive-river-cruise-%2B-more." target="_blank" rel="noopener"> <span style="font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 11px; font-weight: 900; color: #ffffff; letter-spacing: .7px; text-transform: uppercase; white-space: nowrap;">LIMITED TIME OFFER</span> </a></td>
+                        <td style="padding-left: 8px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 12px; line-height: 16px; color: #2b2230; font-weight: 800;">Popular dates selling fast</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <h2 class="deal-title" style="margin: 9px 0 6px; font-family: 'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 26px; font-weight: 900; line-height: 1.15; color: #000000; letter-spacing: .2px;">Lisbon, Porto &amp; Douro Valley Cruise</h2>
+                  <p style="margin: 0 0 8px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 14px; line-height: 1.45; color: #333333;">Port tastings, Lisbon trams, Porto charm and an all-inclusive river cruise through one of Europe's most beautiful wine regions.</p>
+                  <table role="none" border="0" width="100%" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td class="content-left" style="padding-right: 0;" valign="top" width="175">
+                          <p style="margin: 0 0 2px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-weight: 900; font-size: 13px; line-height: 1; letter-spacing: .6px; text-transform: uppercase; color: #ffc24b;">NOW FROM ONLY</p>
+                          <p class="price-big" style="margin: 0 0 4px; font-family: Lato,Arial,sans-serif; font-weight: 900; font-size: 50px; line-height: 1; color: #fb2f54;">$3495</p>
+                          <p style="margin: 0 0 7px; font-family: Lato,Arial,sans-serif; font-size: 12px; color: #555555;">Per Person Twin Share</p>
+                          <table role="none" border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                              <tr>
+                                <td style="padding-right: 10px;" valign="top">
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 12px; font-weight: 800; color: #000;">WORTH ^</p>
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 15px; font-weight: 900; color: #000;">$5735</p>
+                                </td>
+                                <td style="border-left: 1px solid #000; padding-left: 10px;" valign="top">
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 12px; font-weight: 800; color: #000;">SAVE ^</p>
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 15px; font-weight: 900; color: #fb2f54;">$2240</p>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                        <td class="content-right" style="padding-left: 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 13px; line-height: 1.7; color: #333;" valign="top">
+                          <table style="margin-bottom: 6px;" role="none" border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                              <tr>
+                                <td style="padding-right: 4px;" valign="middle"><img style="display: block;" src="https://gwatco-res.cloudinary.com/image/upload/v1761055454/emails/icons/calendar_icon.png" alt="" width="16" height="16"></td>
+                                <td style="font-family: Lato,Arial,sans-serif; font-size: 13px; color: #333; padding-right: 12px;" valign="middle">11 Days</td>
+                                <td style="padding-right: 4px;" valign="middle"><img style="display: block;" src="https://gwatco-res.cloudinary.com/image/upload/v1761055453/emails/icons/location_pin.png" alt="" width="16" height="16"></td>
+                                <td style="font-family: Lato,Arial,sans-serif; font-size: 13px; color: #333;" valign="middle">Lisbon</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <p style="margin: 0 0 3px;">&bull; 7 night Douro Valley river cruise</p>
+                          <p style="margin: 0 0 3px;">&bull; All-inclusive meals and drinks on cruise</p>
+                          <p style="margin: 0 0 3px;">&bull; 4-star hotel stays in Lisbon and Porto</p>
+                          <p style="margin: 0 0 3px;">&bull; High-speed rail from Lisbon to Porto</p>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p style="margin: 12px 0 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 12px; line-height: 18px; color: #fb2f54; font-weight: 900;">Limited cabins available at this price. Lock it in before Portugal gets snapped up.</p>
+                  <table class="btn-row" style="margin-top: 14px; margin-bottom: 24px;" role="none" border="0" width="100%" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="padding-right: 6px;" align="center" width="50%"><a style="display: inline-block; padding: 14px 0; width: 100%; background: #FF3B5C; border-radius: 12px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 14px; font-weight: 900; color: #ffffff; text-decoration: none; letter-spacing: .5px; text-transform: uppercase; text-align: center; mso-line-height-rule: exactly;" href="https://www.dealsaway.com/destination/portugal/trip/OTY2/11-day-lisbon-porto-and-douro-valley-cruise-incl.-lisbon-porto-port-tastings-all-inclusive-river-cruise-%2B-more." target="_blank" rel="noopener">VIEW DEAL</a></td>
+                        <td style="padding-left: 6px;" align="center" width="50%"><a style="display: inline-block; padding: 12px 0; width: 100%; border: 3px solid #FF3B5C; border-radius: 12px; background: #ffffff; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 13px; font-weight: 900; color: #ff3b5c; text-decoration: none; letter-spacing: .4px; text-transform: uppercase; text-align: center; white-space: nowrap; mso-line-height-rule: exactly;" href="tel:+611300956058" target="_blank" rel="noopener">CALL OUR AUSSIE TEAM</a></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding: 0 24px;">
+                  <table role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="border-top: 2px solid #f0f0f0; line-height: 0; font-size: 0;">&nbsp;</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- DEAL 2 -->
+              <tr>
+                <td class="px-16" style="padding: 20px 24px 0;">
+                  <table style="width: 552px;" role="none" border="0" width="552" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td class="hero-main" style="padding-right: 8px; font-size: 0; line-height: 0;" valign="top" width="340"><a style="text-decoration: none;" href="https://www.dealsaway.com/destination/norway/trip/MTAwMg/" target="_blank" rel="noopener" aria-invalid="true"> <img style="display: block; border: 0; border-radius: 14px; width: 332px; height: 220px;" src="https://res.cloudinary.com/dealsaway/image/upload/c_fill,w_664,h_440,g_auto,f_auto,q_auto/v1/dealsaway/1002/trip/1002/featured_product_photo/Norway_andalsnes_HGR_164010_Espen_Mills_i6k17d" alt="Norway fjords" width="332" height="220"> </a></td>
+                        <td class="side-imgs" style="font-size: 0; line-height: 0;" valign="top" width="212"><a style="text-decoration: none;" href="https://www.dealsaway.com/destination/norway/trip/MTAwMg/" target="_blank" rel="noopener" aria-invalid="true"> <img style="display: block; border: 0; border-radius: 14px; width: 212px; height: 106px;" src="https://res.cloudinary.com/dealsaway/image/upload/c_fill,w_424,h_212,g_auto,f_auto,q_auto/v1/dealsaway/1002/trip/1002/product_photo/MS-Midnatsol-DSC2806-www-ingofoertsch-de-EDIT-32321635-min_t7jztb" alt="Hurtigruten ship" width="212" height="106"> </a>
+                          <div style="height: 8px; line-height: 8px; font-size: 8px;">&nbsp;</div>
+                          <a style="text-decoration: none;" href="https://www.dealsaway.com/destination/norway/trip/MTAwMg/" target="_blank" rel="noopener" aria-invalid="true"> <img style="display: block; border: 0; border-radius: 14px; width: 212px; height: 106px;" src="https://res.cloudinary.com/dealsaway/image/upload/c_fill,w_424,h_212,g_auto,f_auto,q_auto/v1/dealsaway/1002/trip/1002/product_photo/KAY-FOCHTMANN-20220501-BERGEN-BRYGGEN-NORWAY-OTTO-SVERDRUP-7303269-KAYFOCHTMANN-29600281-Photo_Kay_Fochtmann-min_howzoj" alt="Bergen Bryggen" width="212" height="106"> </a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table style="margin-top: 10px;" role="presentation" border="0" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="background: #FF3B5C; border-radius: 999px; padding: 7px 15px;" bgcolor="#FF3B5C"><a style="text-decoration: none;" href="https://www.dealsaway.com/destination/norway/trip/MTAwMg/" target="_blank" rel="noopener" aria-invalid="true"> <span style="font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 11px; font-weight: 900; color: #ffffff; letter-spacing: .7px; text-transform: uppercase; white-space: nowrap;">LIMITED TIME OFFER</span> </a></td>
+                        <td style="padding-left: 8px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 12px; line-height: 16px; color: #2b2230; font-weight: 800;">Fjord fever is very real</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <h2 class="deal-title" style="margin: 9px 0 6px; font-family: 'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 26px; font-weight: 900; line-height: 1.15; color: #000000; letter-spacing: .2px;">8 Day Oslo, Bergen, Rail &amp; Sail Norway</h2>
+                  <p style="margin: 0 0 8px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 14px; line-height: 1.45; color: #333333;">Epic fjords, scenic rail journeys, Arctic cruising and proper Norway drama - minus the planning headache.</p>
+                  <table role="none" border="0" width="100%" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td class="content-left" style="padding-right: 0;" valign="top" width="175">
+                          <p style="margin: 0 0 2px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-weight: 900; font-size: 13px; line-height: 1; letter-spacing: .6px; text-transform: uppercase; color: #ffc24b;">NOW FROM ONLY</p>
+                          <p class="price-big" style="margin: 0 0 4px; font-family: Lato,Arial,sans-serif; font-weight: 900; font-size: 50px; line-height: 1; color: #fb2f54;">$2795</p>
+                          <p style="margin: 0 0 7px; font-family: Lato,Arial,sans-serif; font-size: 12px; color: #555555;">Per Person Twin Share</p>
+                          <table role="none" border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                              <tr>
+                                <td style="padding-right: 10px;" valign="top">
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 12px; font-weight: 800; color: #000;">WORTH ^</p>
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 15px; font-weight: 900; color: #000;">$5735</p>
+                                </td>
+                                <td style="border-left: 1px solid #000; padding-left: 10px;" valign="top">
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 12px; font-weight: 800; color: #000;">SAVE ^</p>
+                                  <p style="margin: 0; font-family: Lato,Arial,sans-serif; font-size: 15px; font-weight: 900; color: #fb2f54;">$2240</p>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                        <td class="content-right" style="padding-left: 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 13px; line-height: 1.7; color: #333;" valign="top">
+                          <table style="margin-bottom: 6px;" role="none" border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                              <tr>
+                                <td style="padding-right: 4px;" valign="middle"><img style="display: block;" src="https://gwatco-res.cloudinary.com/image/upload/v1761055454/emails/icons/calendar_icon.png" alt="" width="16" height="16"></td>
+                                <td style="font-family: Lato,Arial,sans-serif; font-size: 13px; color: #333; padding-right: 12px;" valign="middle">8 Days</td>
+                                <td style="padding-right: 4px;" valign="middle"><img style="display: block;" src="https://gwatco-res.cloudinary.com/image/upload/v1761055453/emails/icons/location_pin.png" alt="" width="16" height="16"></td>
+                                <td style="font-family: Lato,Arial,sans-serif; font-size: 13px; color: #333;" valign="middle">Oslo</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <p style="margin: 0 0 3px;">&bull; 7 nights in unique accommodation</p>
+                          <p style="margin: 0 0 3px;">&bull; 2 days Arctic exploration on cruise</p>
+                          <p style="margin: 0 0 3px;">&bull; Ride the iconic Dovre Line</p>
+                          <p style="margin: 0 0 3px;">&bull; 4 breakfasts included</p>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p style="margin: 12px 0 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 12px; line-height: 18px; color: #fb2f54; font-weight: 900;">Norway does not hang around at this price. Check dates while the deal is live.</p>
+                  <table class="btn-row" style="margin-top: 14px; margin-bottom: 24px;" role="none" border="0" width="100%" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="padding-right: 6px;" align="center" width="50%"><a style="display: inline-block; padding: 14px 0; width: 100%; background: #FF3B5C; border-radius: 12px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 14px; font-weight: 900; color: #ffffff; text-decoration: none; letter-spacing: .5px; text-transform: uppercase; text-align: center; mso-line-height-rule: exactly;" href="https://www.dealsaway.com/destination/norway/trip/MTAwMg/" target="_blank" rel="noopener" aria-invalid="true">VIEW DEAL</a></td>
+                        <td style="padding-left: 6px;" align="center" width="50%"><a style="display: inline-block; padding: 12px 0; width: 100%; border: 3px solid #FF3B5C; border-radius: 12px; background: #ffffff; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 13px; font-weight: 900; color: #ff3b5c; text-decoration: none; letter-spacing: .4px; text-transform: uppercase; text-align: center; white-space: nowrap; mso-line-height-rule: exactly;" href="tel:+611300956058" target="_blank" rel="noopener">CALL OUR AUSSIE TEAM</a></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- TRUST STRIP -->
+              <tr>
+                <td style="background: #eaf7fb; padding: 18px 20px;" align="center">
+                  <p style="margin: 0 0 10px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 16px; line-height: 21px; font-weight: 900; color: #2b2230;">Book with confidence, not crossed fingers.</p>
+                  <p style="margin: 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 13px; line-height: 20px; color: #333333;">DealsAway.com is proudly Australian owned &amp; operated, ATIA accredited, and backed by real Aussie humans - before, during and after your holiday.</p>
+                </td>
+              </tr>
+              <!-- CONTACT BAR -->
+              <tr>
+                <td style="background: #2b2230; color: #ffffff; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 14px; line-height: 22px; padding: 15px 16px; mso-line-height-rule: exactly;" align="center">
+                  <p style="margin: 0 0 4px; font-weight: 900;">Want help choosing?</p>
+                  <p style="margin: 0;"><a style="color: #ffffff; text-decoration: underline; font-weight: 800;" href="tel:+611300956058">Call us</a>, <a style="color: #ffffff; text-decoration: underline; font-weight: 800;" href="https://dealsaway.com/#start-live-chat">start live chat</a> or <a style="color: #ffffff; text-decoration: underline; font-weight: 800;" href="https://appointment.dealsaway.com/schedule?event_id=3">book a free call-back</a>.</p>
+                </td>
+              </tr>
+              <!-- FOOTER -->
+              <tr>
+                <td style="padding: 24px 24px 20px;" align="center">
+                  <p style="margin: 0 0 10px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 16px; font-weight: 900; color: #fb2f54;">Better holidays. Better deals. Real Aussie service.</p>
+                  <a style="text-decoration: none;" href="https://www.feefo.com/en-GB/reviews/dealsaway?displayFeedbackType=BOTH&amp;timeFrame=YEAR" target="_blank" rel="noopener" aria-invalid="true"><img style="display: block; margin: 0 auto 12px; max-width: 100%; height: auto; border: 0;" src="https://res.cloudinary.com/dealsaway/image/upload/v1/dealsaway-dev/770/trip/770/product_photo/Screenshot_2025-10-28_235935_zdgrsg" alt="Trust badges" width="420"></a>
+                  <table style="margin: 0 auto;" role="presentation" border="0" width="280" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="border-top: 2px solid #fb2f54; padding: 8px 0; line-height: 0; font-size: 0;">&nbsp;</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p style="margin: 0 0 8px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 16px; font-weight: 900; color: #fb2f54;">Book the escape. Break up the bill.</p>
+                  <img style="display: block; margin: 0 auto 12px; max-width: 100%; height: auto;" src="https://res.cloudinary.com/dealsaway/image/upload/v1/dealsaway-dev/770/trip/770/product_photo/Screenshot_2025-10-29_000523_pkmwzu" alt="BNPL options" width="280">
+                  <table style="margin: 0 auto;" role="presentation" border="0" width="280" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="border-top: 2px solid #fb2f54; padding: 8px 0; line-height: 0; font-size: 0;">&nbsp;</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table style="margin: 0 auto 12px;" role="presentation" border="0" cellspacing="0" cellpadding="0">
+                    <tbody>
+                      <tr>
+                        <td style="padding: 0 8px;"><a style="text-decoration: none;" href="https://www.instagram.com/dealsaway/" target="_blank" rel="noopener"><img style="display: block; border: 0;" src="https://hfikpy.stripocdn.email/content/assets/img/social-icons/logo-black/instagram-logo-black.png" alt="Instagram" width="32" height="32"></a></td>
+                        <td style="padding: 0 8px;"><a style="text-decoration: none;" href="https://www.facebook.com/DealsAway" target="_blank" rel="noopener"><img style="display: block; border: 0;" src="https://hfikpy.stripocdn.email/content/assets/img/social-icons/logo-black/facebook-logo-black.png" alt="Facebook" width="32" height="32"></a></td>
+                        <td style="padding: 0 8px;"><a style="text-decoration: none;" href="https://www.linkedin.com/company/dealsaway/" target="_blank" rel="noopener"><img style="display: block; border: 0;" src="https://hfikpy.stripocdn.email/content/assets/img/social-icons/logo-black/linkedin-logo-black.png" alt="LinkedIn" width="32" height="32"></a></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <a style="text-decoration: none;" href="https://www.globalworkandtravel.com/" target="_blank" rel="noopener"><img style="display: block; margin: 0 auto 8px; border: 0;" src="https://hfikpy.stripocdn.email/content/guids/CABINET_429e8c055436e1b80bcd9e9cc34738e4/images/artboard_5_yr6.png" alt="The Global Work &amp; Travel Group" width="125" height="42"></a>
+                  <p style="margin: 0 0 6px; font-family: Lato,Arial,sans-serif; font-size: 16px; font-weight: bold; color: #fb2f54;">The Global Work &amp; Travel Group</p>
+                  <p style="margin: 0 0 12px; font-family: Lato,Arial,sans-serif; font-size: 11px; line-height: 1.5; color: #000000;">DealsAway.com is proudly part of the Global Work &amp; Travel family of brands, a worldwide leader in life-changing travel &amp; technology.</p>
+                  <p style="margin: 0 0 6px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 11px; line-height: 1.4; color: #545c5f;">Copyright &copy; 2026 | DealsAway.com Pty Ltd. | ABN 29 641 656 877 | All rights reserved<br>Level 1, 55 Collins St., Melbourne, VIC, 3000 | Level 2, 194 Varsity Pde., Gold Coast, QLD, 4227</p>
+                  <p style="margin: 0 0 6px; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 12px; line-height: 1.4; color: #000;"><strong>Need a break from emails?</strong> | <a style="color: #000; text-decoration: underline;" href="{%unsubscribe_url%}" aria-invalid="true">Unsubscribe</a></p>
+                  <p style="margin: 0; font-family: Lato,Arial,'Helvetica Neue',Helvetica,sans-serif; font-size: 12px; line-height: 1.4; color: #000;"><a style="color: #000; text-decoration: none;" href="https://dealsaway.com/privacy-policy" target="_blank" rel="noopener"><strong>Privacy Policy</strong></a> | <a style="color: #000; text-decoration: none;" href="https://dealsaway.com/booking-conditions" target="_blank" rel="noopener"><strong>Terms &amp; Conditions</strong></a> | <strong>^<a style="color: #000; text-decoration: none;" href="https://dealsaway.com/booking-conditions" target="_blank" rel="noopener">Up to (see website)</a></strong></p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</center>
